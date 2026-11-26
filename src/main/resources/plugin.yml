@@ -1,0 +1,5 @@
+name: Deathban
+version: '1.0.0'
+main: me.deathban.DeathbanPlugin
+api-version: '26.3'
+description: Bans players when they die. Unban them with /pardon.
